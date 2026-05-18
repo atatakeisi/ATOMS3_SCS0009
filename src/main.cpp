@@ -35,7 +35,7 @@ private:
   float rate = 0.0f;
 };
 
-const int SERVO_TX_PIN = 2;  // ATOM S3 Port A G2
+const int SERVO_TX_PIN = 38; // ATOM S3 G38
 unsigned long lastDisplayUpdate = 0;
 unsigned long lastSerialUpdate = 0;
 unsigned long txCount = 0;
@@ -789,7 +789,7 @@ void setup() {
   drawStatus();
   
   Serial1.begin(1000000, SERIAL_8N1, -1, SERVO_TX_PIN);
-  Serial.println("[UART] Serial1 baud=1000000 tx=GPIO2(G2)");
+  Serial.println("[UART] Serial1 baud=1000000 tx=GPIO38(G38)");
   
   if (!M5.Imu.isEnabled()) {
     Serial.println("[IMU] not available");
